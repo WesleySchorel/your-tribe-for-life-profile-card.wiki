@@ -15,7 +15,7 @@ Met behulp van de documentatie, tutorials en hulp van klasgenoten ben ik het ste
 
 Vervolgens heb ik een page in de slice machine aangemaakt met een uid. Hierin heb ik een slices aangemaakt waarin content geplaatst kan worden via het dashboard. Deze data haal ik op in mijn code.
 
-`
+```js
 import { createClient } from "$lib/prismicio"
 
 export async function load({fetch, request}){
@@ -25,4 +25,4 @@ export async function load({fetch, request}){
 
     return document.data
 }
-`
+```
