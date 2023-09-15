@@ -14,4 +14,5 @@ Ik ben opnieuw begonnen met ontwerpen. Ik wou een website maken die wat meer kle
 Dit zijn de schetsen die hier bij horen:
 
 Dit is het uitgewerkte design in figma:
+
 ![image](https://github.com/WesleySchorel/your-tribe-for-life-profile-card/assets/112857487/22d6a28f-ae45-423a-af68-30fc60d78700)
