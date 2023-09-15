@@ -5,4 +5,4 @@
 * [Ontwerpen](https://github.com/WesleySchorel/your-tribe-for-life-profile-card/wiki/Ontwerpen)
 * [Bouwen](https://github.com/WesleySchorel/your-tribe-for-life-profile-card/wiki/Bouwen)
 * [Integreren](https://github.com/WesleySchorel/your-tribe-for-life-profile-card/wiki/Integreren)
-* ✅ Testen
+* [Testen](https://github.com/WesleySchorel/your-tribe-for-life-profile-card/wiki/Testen)
